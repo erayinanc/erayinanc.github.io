@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     if (entry.isIntersecting) {
                         const id = entry.target.getAttribute("id");
                         sectionLinks.forEach((link) => {
-                            link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+                            link.classList.toggle("active", id !== "hero" && link.getAttribute("href") === `#${id}`);
                         });
                     }
                 });

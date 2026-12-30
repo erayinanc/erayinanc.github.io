@@ -1,5 +1,11 @@
-# Personal page of Eray Inanc
+# Personal Website of Eray Inanc
 
-Link to the page is [https://erayinanc.github.io/](https://erayinanc.github.io/).
+Live site: [https://erayinanc.com](https://erayinanc.com) (hosted at [https://erayinanc.github.io/](https://erayinanc.github.io/)).
 
-Modify `index.html` for text, `style.css` for style.
+## Structure
+
+- `index.html`: Page content (Hero, About, Experience, 19 linked Publications, Talks & Posters, Awards, Media, Contact).
+- `style.css`: Responsive layout and crimson/light styling.
+- `js/script.js`: Mobile navigation menu, active section highlighting, and publications expand/collapse toggle.
+- `media/`: Optimized animated WebP simulation clips (`ai.webp`, `turbjet.webp`).
+- `Eray_Inanc_CV.pdf`: Downloadable 1-page CV built from the private `erayinanc/cv` repository.

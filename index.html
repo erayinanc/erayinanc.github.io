@@ -3,184 +3,291 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eray Inanc | AI & Computational Science</title>
-    
-    <meta name="description" content="Eray Inanc is an engineer and scientist with a PhD in computational sciences, working at Microsoft Research AI4Science on AI-based solutions for exascale computing.">
-    <meta property="og:title" content="Eray Inanc | AI & Computational Science">
-    <meta property="og:description" content="Portfolio of Eray Inanc, showcasing projects, publications, and talks in AI, HPC, and computational sciences.">
-    <meta property="og:image" content="EI_Image.jpeg">
-    <meta property="og:url" content="https://erayinanc.github.io/"> <meta name="twitter:card" content="summary_large_image">
+    <title>Eray Inanc | AI Infrastructure, Distributed Training &amp; HPC</title>
 
+    <meta name="description" content="Eray Inanc is a Senior Research Software Development Engineer at Microsoft Research AI for Science focusing on AI infrastructure, distributed deep learning training, and high-performance computing.">
+    <meta property="og:title" content="Eray Inanc | AI Infrastructure, Distributed Training &amp; HPC">
+    <meta property="og:description" content="Senior Research Software Development Engineer at Microsoft Research AI for Science. Experience, open-source work, publications, and talks in AI infrastructure, distributed DL, and HPC.">
+    <meta property="og:image" content="https://erayinanc.github.io/EI_Image.jpeg">
+    <meta property="og:url" content="https://erayinanc.github.io/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="EI_Image.jpeg"> </head>
+    <link rel="icon" type="image/jpeg" href="EI_Image.jpeg">
+</head>
 <body>
+
+    <header>
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#hero" class="nav-logo">Eray Inanc</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#publications" class="nav-link">Publications</a></li>
+                <li class="nav-item"><a href="#talks" class="nav-link">Talks</a></li>
+                <li class="nav-item"><a href="#media" class="nav-link">Media</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="Eray_Inanc_CV.pdf" class="nav-link nav-cta" target="_blank" rel="noopener noreferrer">CV</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
 
     <main>
         <section id="hero">
-            <img src="EI_Image.jpeg" alt="Eray Inanc profile picture" class="profile-pic">
+            <img src="EI_Image.jpeg" alt="Eray Inanc profile picture" class="profile-pic" width="180" height="180">
             <h1 class="hero-title">Eray Inanc</h1>
-            <p class="hero-subtitle">Engineer & Scientist | Microsoft AI for Science | Distributed DL, HPC, Cloud</p>
+            <p class="hero-subtitle">Senior Research Software Development Engineer | Microsoft Research AI for Science</p>
+            <p class="hero-meta">AI Infrastructure &middot; Distributed Training &middot; HPC &middot; Germany (Remote)</p>
             <div class="social-links">
-                <a href="mailto:einanc@outlook.de" class="btn btn-primary" target="_blank" rel="noopener noreferrer">einanc@outlook.de</a>
-                <a href="https://linkedin.com/in/erayinanc/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="Eray_Inanc_CV.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download CV</a>
+                <a href="mailto:einanc@outlook.de" class="btn btn-outline">einanc@outlook.de</a>
                 <a href="https://github.com/erayinanc" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/erayinanc/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://scholar.google.de/citations?user=qhwkYT0AAAAJ&amp;hl=en" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                <a href="https://www.microsoft.com/en-us/research/people/erayinanc/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Microsoft Research</a>
             </div>
         </section>
 
         <section id="about" class="content-section">
             <h2>About me</h2>
             <div class="about-content">
-                <p align="justify">
-                    I'm an engineer and scientist with a PhD in computational sciences, currently working at
-                    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/"><strong>Microsoft Research AI for Science</strong></a> as a senior research software development engineer.
-                    My interests lie on distributed deep learning training, high-performance computing and cloud infrastructure for machine learning workflows.
+                <p>
+                    I am an AI Systems and Research Software Engineer with a PhD in Computational Sciences and over 10 years of experience building scalable cloud and HPC infrastructure for machine learning and scientific computing. I currently work at
+                    <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-ai-for-science/" target="_blank" rel="noopener noreferrer">Microsoft Research AI for Science</a> as a Senior Research Software Development Engineer, focusing on distributed deep learning training, automated ML pipelines, and Azure compute platforms.
                 </p>
-                <p align="justify">
-                    During my time at the <strong><a href="https://www.fz-juelich.de/en/ias/jsc">Jülich Supercomputing Centre (JSC)</a></strong>, I developed and maintained
-                    <strong><a href="https://ai4hpc.rtfd.io/">AI4HPC</a></strong>, an open-source library designed to apply state-of-the-art deep learning models to advanced aerospace use-cases, leveraging HPC systems.
+                <p>
+                    Previously at the <a href="https://www.fz-juelich.de/en/ias/jsc" target="_blank" rel="noopener noreferrer">J&uuml;lich Supercomputing Centre (JSC)</a>, I conducted exascale AI research within <a href="https://coe-raise.eu" target="_blank" rel="noopener noreferrer">CoE RAISE</a> and created <a href="https://ai4hpc.rtfd.io/" target="_blank" rel="noopener noreferrer">AI4HPC</a>, an open-source library for distributed deep learning training on HPC clusters using scientific datasets.
                 </p>
+                <div class="skill-tags" aria-label="Core technical stack">
+                    <span class="tag">PyTorch</span>
+                    <span class="tag">DeepSpeed</span>
+                    <span class="tag">Megatron</span>
+                    <span class="tag">NCCL</span>
+                    <span class="tag">Azure (Compute, Azure ML)</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">Kubernetes (AKS)</span>
+                    <span class="tag">Terraform</span>
+                    <span class="tag">SLURM / PBS</span>
+                    <span class="tag">MPI / CUDA</span>
+                    <span class="tag">GitHub Actions</span>
+                    <span class="tag">Python / Bash / C / Fortran</span>
+                </div>
             </div>
         </section>
 
-       <section id="publications" class="content-section">
+        <section id="experience" class="content-section">
+            <h2>Experience</h2>
+            <div class="timeline">
+                <article class="list-container experience-card">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Senior Research Software Development Engineer</h3>
+                            <p class="exp-org">Microsoft Research AI for Science</p>
+                        </div>
+                        <span class="exp-dates">02/2024 - Present &middot; Remote, Germany</span>
+                    </div>
+                    <ul>
+                        <li>Design and operate Azure cloud infrastructure for large-scale ML workflows (<a href="https://arxiv.org/abs/2512.13668" target="_blank" rel="noopener noreferrer">QFANG &middot; arXiv:2512.13668</a>).</li>
+                        <li>Optimize performance, scaling, and cloud cost for distributed training (PyTorch, DeepSpeed, Megatron).</li>
+                        <li>Manage Azure compute, storage, and scheduled ML pipelines while automating CI/CD and developer workflows to improve security and velocity.</li>
+                    </ul>
+                </article>
+
+                <article class="list-container experience-card">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Senior Researcher</h3>
+                            <p class="exp-org">Forschungszentrum J&uuml;lich (JSC)</p>
+                        </div>
+                        <span class="exp-dates">05/2021 - 12/2023 &middot; J&uuml;lich, Germany</span>
+                    </div>
+                    <ul>
+                        <li>Led exascale AI- and simulation-based engineering research within <a href="https://coe-raise.eu" target="_blank" rel="noopener noreferrer">CoE RAISE (coe-raise.eu)</a>.</li>
+                        <li>Architected scalable AI training pipelines on Tier-0 HPC clusters (SLURM/PBS) for aerospace CFD.</li>
+                        <li>Created and maintained <a href="https://ai4hpc.rtfd.io/" target="_blank" rel="noopener noreferrer">AI4HPC (ai4hpc.rtfd.io)</a>, an open-source distributed deep learning library for HPC systems, and benchmarked training &amp; HPO at scale.</li>
+                    </ul>
+                </article>
+
+                <article class="list-container experience-card">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Researcher (PhD)</h3>
+                            <p class="exp-org">University of Duisburg-Essen</p>
+                        </div>
+                        <span class="exp-dates">07/2015 - 04/2021 &middot; Duisburg, Germany</span>
+                    </div>
+                    <ul>
+                        <li>Developed massively parallel MPI simulation frameworks for chemical industry on HPC clusters.</li>
+                        <li>Formulated and validated turbulence-chemistry interaction models via flame-resolved Large-Eddy Simulation (LES).</li>
+                        <li>Secured a 48M CPUh Gauss GCS Award on HLRS HazelHen (Cray XC40) and supervised graduate theses.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="publications" class="content-section">
             <h2>Publications</h2>
             <div class="list-container">
-                <ul>
+                <ul class="pub-list" id="pub-list">
                     <li>
-                        <strong>A scientific reasoning model for organic synthesis procedure generation.</strong><br>
-                        Guoqing Liu, Junren Li, Zihan Zhao, <strong>E. Inanc</strong>, Krzysztof Maziarz, Jose Garrido Torres, Victor Garcia Satorras, Shoko Ueda, Christopher M. Bishop and Marwin Segler, <em>arXiv:2512.13668</em> (2025).
+                        <a href="https://arxiv.org/abs/2512.13668" target="_blank" rel="noopener noreferrer"><strong>A Scientific Reasoning Model for Organic Synthesis Procedure Generation.</strong></a><br>
+                        G. Liu, J. Li, Z. Zhao, <strong>E. Inanc</strong>, K. Maziarz, J. Garrido Torres, V. Garcia Satorras, S. Ueda, C. M. Bishop, M. H. S. Segler. <em>arXiv:2512.13668</em> (2025).
                     </li>
                     <li>
-                        <strong>Prediction of turbulent boundary layer flow dynamics with Transformers.</strong><br>
-                        R. Sarma, F. Hübenthal, <strong>E. Inanc</strong> and A. Lintermann, <em>Mathematics 12</em> (2024).
+                        <a href="https://doi.org/10.3390/math12192998" target="_blank" rel="noopener noreferrer"><strong>Prediction of Turbulent Boundary Layer Flow Dynamics with Transformers.</strong></a><br>
+                        R. Sarma, F. H&uuml;benthal, <strong>E. Inanc</strong>, A. Lintermann. <em>Mathematics, 12(19), 2998</em> (2024).
                     </li>
                     <li>
-                        <strong>Parallel and scalable AI in HPC systems for CFD applications and beyond.</strong><br>
-                        R. Sarma, <strong>E. Inanc</strong>, M. Aach and A. Lintermann, <em>Frontiers in High Performance Computing 2</em> (2024).
+                        <a href="https://doi.org/10.3389/fhpcp.2024.1444337" target="_blank" rel="noopener noreferrer"><strong>Parallel and Scalable AI in HPC Systems for CFD Applications and Beyond.</strong></a><br>
+                        R. Sarma, <strong>E. Inanc</strong>, M. Aach, A. Lintermann. <em>Frontiers in High Performance Computing, 2</em> (2024).
                     </li>
                     <li>
-                        <strong>Accelerating hyperparameter optimization algorithms with mixed precision.</strong><br>
-                        M. Aach, R. Sarma, <strong>E. Inanc</strong>, M. Riedel and A. Lintermann, <em>SC-W’23</em> (2023).
+                        <a href="https://doi.org/10.1145/3624062.3624259" target="_blank" rel="noopener noreferrer"><strong>Accelerating Hyperparameter Optimization Algorithms with Mixed Precision.</strong></a><br>
+                        M. Aach, R. Sarma, <strong>E. Inanc</strong>, M. Riedel, A. Lintermann. <em>Proceedings of the SC '23 Workshops (SC-W'23)</em> (2023).
                     </li>
                     <li>
-                        <strong>Large scale performance analysis of distributed deep learning frameworks for convolutional neural networks.</strong><br>
-                        M. Aach, <strong>E. Inanc</strong>, R. Sarma, M. Riedel and A. Lintermann, <em>J. Big Data 10</em> (2023).
+                        <a href="https://proceedings.mlr.press/v224/aach23a.html" target="_blank" rel="noopener noreferrer"><strong>Optimal Resource Allocation for Early Stopping-Based Neural Architecture Search Methods.</strong></a><br>
+                        M. Aach, <strong>E. Inanc</strong>, R. Sarma, M. Riedel, A. Lintermann. <em>Proceedings of AutoML 2023 (PMLR, Vol. 224)</em> (2023).
                     </li>
                     <li>
-                        <strong>Lagrangian filtered density function modelling of a turbulent stratified flame combined with flamelet approach.</strong><br>
-                        S.-J. Baik, <strong>E. Inanc</strong>, M. Klein and A. Kempf, <em>Phy. Fluids 34</em> (2022).
+                        <a href="https://doi.org/10.1186/s40537-023-00765-w" target="_blank" rel="noopener noreferrer"><strong>Large Scale Performance Analysis of Distributed Deep Learning Frameworks for Convolutional Neural Networks.</strong></a><br>
+                        M. Aach, <strong>E. Inanc</strong>, R. Sarma, M. Riedel, A. Lintermann. <em>Journal of Big Data, 10, 96</em> (2023).
                     </li>
-                    <li>
-                        <strong>A-posteriori assessment of Large-Eddy Simulation subgrid-closures for momentum and scalar fluxes in a turbulent premixed burner experiment.</strong><br>
-                        L. Engelmann, J. Hasslberger, <strong>E. Inanc</strong>, M. Klein and A. Kempf, <em>Comp. Fluids 240</em> (2022).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1063/5.0093942" target="_blank" rel="noopener noreferrer"><strong>Lagrangian Filtered Density Function Modelling of a Turbulent Stratified Flame Combined with Flamelet Approach.</strong></a><br>
+                        S.-J. Baik, <strong>E. Inanc</strong>, M. Rieth, A. Kempf. <em>Physics of Fluids, 34, 075110</em> (2022).
                     </li>
-                    <li>
-                        <strong>An experimental/numerical investigation of non-reacting turbulent flow in a piloted premixed Bunsen burner.</strong><br>
-                        J. Pareja, T. Lipkowicz, <strong>E. Inanc</strong>, C. D. Carter, A. Kempf and I. Boxx, <em>EoF 63</em> (2022).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.compfluid.2022.105441" target="_blank" rel="noopener noreferrer"><strong>A-Posteriori Assessment of Large-Eddy Simulation Subgrid-Closures for Momentum and Scalar Fluxes in a Turbulent Premixed Burner Experiment.</strong></a><br>
+                        L. Engelmann, J. Hasslberger, <strong>E. Inanc</strong>, M. Klein, A. Kempf. <em>Computers &amp; Fluids, 240, 105441</em> (2022).
                     </li>
-                    <li>
-                        <strong>Scalar gradient and flame propagation statistics of a flame-resolved laboratory-scale turbulent stratified burner simulation.</strong><br>
-                        <strong>E. Inanc</strong>, A. Kemp and N. Chakraborty, <em>C&F 238</em> (2022).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1007/s00348-021-03377-3" target="_blank" rel="noopener noreferrer"><strong>An Experimental/Numerical Investigation of Non-Reacting Turbulent Flow in a Piloted Premixed Bunsen Burner.</strong></a><br>
+                        J. Pareja, T. Lipkowicz, <strong>E. Inanc</strong>, C. D. Carter, A. Kempf, I. Boxx. <em>Experiments in Fluids, 63</em> (2022).
                     </li>
-                     <li>
-                        <strong>Numerical simulation of pulsed and stratified combustion.</strong><br>
-                        <strong>E. Inanc</strong>, PhD Thesis, <em>Universität Duisburg-Essen</em> (2021).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.combustflame.2021.111917" target="_blank" rel="noopener noreferrer"><strong>Scalar Gradient and Flame Propagation Statistics of a Flame-Resolved Laboratory-Scale Turbulent Stratified Burner Simulation.</strong></a><br>
+                        <strong>E. Inanc</strong>, A. Kempf, N. Chakraborty. <em>Combustion and Flame, 238, 111917</em> (2022).
                     </li>
-                    <li>
-                        <strong>Fully Resolved Auto-Igniting Transient Jet Flame Simulation.</strong><br>
-                        <strong>E. Inanc</strong> and A. Kempf, <em>High Performance Computing in Science and Engineering ’19</em> 249-262 (2021).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.17185/duepublico/75326" target="_blank" rel="noopener noreferrer"><strong>Numerical Simulation of Pulsed and Stratified Combustion.</strong></a><br>
+                        <strong>E. Inanc</strong>. <em>PhD Thesis, University of Duisburg-Essen</em> (2021).
                     </li>
-                    <li>
-                        <strong>Effect of sub-grid wrinkling factor modelling on the Large Eddy Simulation of turbulent stratified combustion.</strong><br>
-                        <strong>E. Inanc</strong>, A. Kempf and N. Chakraborty, <em>CTM 25</em> (2021).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1007/978-3-030-66792-4" target="_blank" rel="noopener noreferrer"><strong>Fully Resolved Auto-Igniting Transient Jet Flame Simulation.</strong></a><br>
+                        <strong>E. Inanc</strong>, A. Kempf. <em>High Performance Computing in Science and Engineering '19, pp. 249-262</em> (2021).
                     </li>
-                    <li>
-                        <strong>A simple post-processing method to correct species predictions in artificially thickened turbulent flames.</strong><br>
-                        P. Gruhlke, <strong>E. Inanc</strong>, R. Mercier, B. Fiorina and A. Kempf, <em>Proc. Comb. Inst. 38</em> (2020).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1080/13647830.2021.1962546" target="_blank" rel="noopener noreferrer"><strong>Effect of Sub-Grid Wrinkling Factor Modelling on the Large Eddy Simulation of Turbulent Stratified Combustion.</strong></a><br>
+                        <strong>E. Inanc</strong>, A. Kempf, N. Chakraborty. <em>Combustion Theory and Modelling, 25(5), 911-939</em> (2021).
                     </li>
-                    <li>
-                        <strong>Detailed simulations of the DLR auto-igniting pulsed jet experiment.</strong><br>
-                        <strong>E. Inanc</strong>, J. T. Lipkowicz and A. Kempf, <em>Fuel 284</em> (2020).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.proci.2020.06.215" target="_blank" rel="noopener noreferrer"><strong>A Simple Post-Processing Method to Correct Species Predictions in Artificially Thickened Turbulent Flames.</strong></a><br>
+                        P. Gruhlke, <strong>E. Inanc</strong>, R. Mercier, B. Fiorina, A. Kempf. <em>Proceedings of the Combustion Institute, 38(2), 2977-2984</em> (2020).
                     </li>
-                    <li>
-                        <strong>Analysis of mixture stratification effects on unstrained laminar flames.</strong><br>
-                        <strong>E. Inanc</strong>, N. Chakraborty and A. Kempf, <em>C&F 219</em> (2020).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.fuel.2020.118947" target="_blank" rel="noopener noreferrer"><strong>Detailed Simulations of the DLR Auto-Igniting Pulsed Jet Experiment.</strong></a><br>
+                        <strong>E. Inanc</strong>, J. T. Lipkowicz, A. Kempf. <em>Fuel, 284, 118947</em> (2020).
                     </li>
-                    <li>
-                        <strong>Numerical study of a pulsed auto-igniting jet flame with detailed tabulated chemistry.</strong><br>
-                        <strong>E. Inanc</strong> and A. Kempf, <em>Fuel 252</em> (2019).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.combustflame.2020.06.009" target="_blank" rel="noopener noreferrer"><strong>Analysis of Mixture Stratification Effects on Unstrained Laminar Flames.</strong></a><br>
+                        <strong>E. Inanc</strong>, N. Chakraborty, A. Kempf. <em>Combustion and Flame, 219</em> (2020).
                     </li>
-                    <li>
-                        <strong>Studying transient jet flames by high-resolution LES using premixed flamelet chemistry.</strong><br>
-                        <strong>E. Inanc</strong>, F. Proch and A. Kempf, <em>DLES XI:237-243</em> (2019).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.fuel.2019.04.074" target="_blank" rel="noopener noreferrer"><strong>Numerical Study of a Pulsed Auto-Igniting Jet Flame with Detailed Tabulated Chemistry.</strong></a><br>
+                        <strong>E. Inanc</strong>, A. Kempf. <em>Fuel, 252, 408-416</em> (2019).
                     </li>
-                    <li>
-                        <strong>High-resolution LES of a starting jet.</strong><br>
-                        <strong>E. Inanc</strong>, M. T. Nguyen, S. A. Kaiser and A. Kempf, <em>Comp. Fluids 140</em> (2016).
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1007/978-3-030-04915-7_32" target="_blank" rel="noopener noreferrer"><strong>Studying Transient Jet Flames by High-Resolution LES using Premixed Flamelet Chemistry.</strong></a><br>
+                        <strong>E. Inanc</strong>, F. Proch, A. Kempf. <em>Direct and Large Eddy Simulation XI (DLES XI), pp. 237-243</em> (2019).
+                    </li>
+                    <li class="pub-extra">
+                        <a href="https://doi.org/10.1016/j.compfluid.2016.10.022" target="_blank" rel="noopener noreferrer"><strong>High-Resolution LES of a Starting Jet.</strong></a><br>
+                        <strong>E. Inanc</strong>, M. T. Nguyen, S. A. Kaiser, A. Kempf. <em>Computers &amp; Fluids, 140</em> (2016).
                     </li>
                 </ul>
             </div>
-             <div class="button-group">
-                <a href="https://scholar.google.de/citations?user=qhwkYT0AAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View All on Google Scholar</a>
+            <div class="button-group">
+                <button type="button" id="toggle-pubs" class="btn btn-primary" aria-expanded="false">Show all 19 publications</button>
+                <a href="https://scholar.google.de/citations?user=qhwkYT0AAAAJ&amp;hl=en" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View All on Google Scholar</a>
             </div>
         </section>
 
         <section id="talks" class="content-section">
-            <h2>Talks & Posters</h2>
+            <h2>Talks &amp; Posters</h2>
             <div class="list-container">
                 <h3>Selected talks</h3>
                 <ul>
-                    <li>Reconstruction of near-wall quantities from filtered flows using Convolutional Defiltering Model, ParCFD (2023), Cuenca/Ecuador</li>
-                    <li>Parallel and scalable deep learning to reconstruct actuated turbulent boundary layer flows. Part II: autoencoder training on HPC systems, ParCFD (2022), Alba/Italy</li>
-                    <li>Fully resolved auto-igniting transient jet flame simulation, 22. Results and Review Workshop of the HLRS (2019), Stuttgart/Germany</li>
-                    <li>Numerical study on pulsed jet flames: tabulated methods against direct chemistry, 29. Deutscher Flammentag (2019), Bochum/Germany</li>
-                    <li>LES of a pulsating jet flame in a hot co-flow, ETMM 12 (2018), Montpellier/France</li>
-                    <li>Statistical analysis of pulsating methane flames issued into hot co-flow by LES with FGM, JMGICS (2018), Sorrento/Italy</li>
-                    <li>Investigation of non-premixed piloted methane flames by LES with flamelet generated manifolds, MCS 10 (2017), Naples/Italy</li>
-                    <li>Studying transient jet flames by high-resolution LES using premixed flamelet chemistry, DLES 11 (2017), Pisa/Italy</li>
+                    <li>Reconstruction of near-wall quantities from filtered flows using Convolutional Defiltering Model, <em>ParCFD</em> (2023), Cuenca, Ecuador</li>
+                    <li>Parallel and scalable deep learning to reconstruct actuated turbulent boundary layer flows. Part II: Autoencoder training on HPC systems, <em>ParCFD</em> (2022), Alba, Italy</li>
+                    <li>Fully resolved auto-igniting transient jet flame simulation, <em>22nd Results and Review Workshop of the HLRS</em> (2019), Stuttgart, Germany</li>
+                    <li>Numerical study on pulsed jet flames: tabulated methods against direct chemistry, <em>29. Deutscher Flammentag</em> (2019), Bochum, Germany</li>
+                    <li>LES of a pulsating jet flame in a hot co-flow, <em>ETMM 12</em> (2018), Montpellier, France</li>
+                    <li>Statistical analysis of pulsating methane flames issued into hot co-flow by LES with FGM, <em>JMGICS</em> (2018), Sorrento, Italy</li>
+                    <li>Investigation of non-premixed piloted methane flames by LES with flamelet generated manifolds, <em>MCS 10</em> (2017), Naples, Italy</li>
+                    <li>Studying transient jet flames by high-resolution LES using premixed flamelet chemistry, <em>DLES 11</em> (2017), Pisa, Italy</li>
                 </ul>
             </div>
             <div class="list-container">
                 <h3>Posters</h3>
                 <ul>
-                    <li>AI4HPC: library to train AI models on HPC Systems using CFD datasets, NeurIPS 23 (2023), New Orleans/USA</li>
-                    <li>Large-Eddy Simulation of auto-igniting pulsating methane flames with multi-dimensional tabulated chemistry, Combustion Symposium 37 (2018), Dublin/Ireland</li>
-                    <li>Combustion regime investigations of turbulent flames by flame-resolved simulations, TNF 14 (2018), Dublin/Ireland</li>
-                    <li>Large Eddy Simulation of pulsating jet flames with detailed tabulated chemistry, 28. Deutscher Flammentag (2017), Darmstadt/Germany</li>
-                    <li>Investigation of the auto-ignition of an impulsively started methane jet emitting into a vitiated co-flow, Future Fuels Workshop (2016), Thuwal/Saudi-Arabia</li>
+                    <li>AI4HPC: Library to train AI models on HPC systems using CFD datasets, <em>NeurIPS (WANT Workshop)</em> (2023), New Orleans, USA</li>
+                    <li>Large-Eddy Simulation of auto-igniting pulsating methane flames with multi-dimensional tabulated chemistry, <em>37th International Symposium on Combustion</em> (2018), Dublin, Ireland</li>
+                    <li>Combustion regime investigations of turbulent flames by flame-resolved simulations, <em>TNF 14</em> (2018), Dublin, Ireland</li>
+                    <li>Large Eddy Simulation of pulsating jet flames with detailed tabulated chemistry, <em>28. Deutscher Flammentag</em> (2017), Darmstadt, Germany</li>
+                    <li>Investigation of the auto-ignition of an impulsively started methane jet emitting into a vitiated co-flow, <em>Future Fuels Workshop</em> (2016), Thuwal, Saudi Arabia</li>
                 </ul>
             </div>
         </section>
-        
+
         <section id="awards" class="content-section">
             <h2>Awards</h2>
             <div class="list-container award-list">
                 <ul>
-                    <li><strong>Gauss GCS Large Scale Project Award:</strong> 48 million CPUh in High-Performance Computing Center Stuttgart (HazelHen, Cray XC40): 2018 – 2019 (Kz: 44141 GCS-JFLA)</li>
+                    <li><strong>Gauss GCS Large-Scale Project Award:</strong> 48M CPUh at the High-Performance Computing Center Stuttgart (HazelHen, Cray XC40), 2018-2019 (Kz: 44141 GCS-JFLA)</li>
                 </ul>
             </div>
         </section>
-        
+
         <section id="media" class="content-section">
             <h2>Media</h2>
-            <img src="ai.gif" alt="DLR hot co-flow flame">
-            <img src="turbjet.gif" alt="Turbulent pulsed jet">
-        </section>
-        
-        <section id="contact" class="content-section">
-            <h2>Get in touch</h2>
-            <div class="button-group">
-                <a href="mailto:einanc@outlook.de" class="btn btn-primary" target="_blank" rel="noopener noreferrer">einanc@outlook.de</a>
-                <a href="https://linkedin.com/in/erayinanc/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <div class="media-grid">
+                <figure class="media-card">
+                    <img src="media/ai.webp" alt="DLR hot co-flow flame 3D LES simulation" loading="lazy" width="600" height="235">
+                    <figcaption>DLR auto-igniting pulsed jet flame in a hot co-flow (3D LES isosurface visualization).</figcaption>
+                </figure>
+                <figure class="media-card">
+                    <img src="media/turbjet.webp" alt="Turbulent pulsed jet ignition simulation" loading="lazy" width="542" height="211">
+                    <figcaption>Flame-resolved simulation of a turbulent pulsed jet ignition sequence.</figcaption>
+                </figure>
             </div>
         </section>
 
+        <section id="contact" class="content-section">
+            <h2>Get in touch</h2>
+            <div class="button-group">
+                <a href="mailto:einanc@outlook.de" class="btn btn-primary">einanc@outlook.de</a>
+                <a href="Eray_Inanc_CV.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Download CV</a>
+                <a href="https://linkedin.com/in/erayinanc/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/erayinanc" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.microsoft.com/en-us/research/people/erayinanc/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Microsoft Research</a>
+            </div>
+        </section>
     </main>
 
     <footer id="footer">
-        <p>&copy; 2025 Eray Inanc. All rights reserved.</p>
+        <p>&copy; 2026 Eray Inanc. All rights reserved.</p>
     </footer>
-    
+
     <script src="js/script.js"></script>
 </body>
 </html>
